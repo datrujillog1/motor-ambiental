@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Datos privados
+Datos_Evaluación/
+Datos_Pruebas/
+Resultados/
+
+# Documentos
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.txt
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Credenciales
+.env
+.env.*
+
+# Editores
+.vscode/
+.idea/
