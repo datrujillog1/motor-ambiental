@@ -6,7 +6,7 @@ from pathlib import Path
 
 from Funciones_Metadatos import extraer_metadatos
 from Parser_Estructura import extraer_estructura_articulos
-from Funciones_Digitalización import leer_pdf, guardar_texto
+from Funciones_Digitalizacion import leer_pdf, guardar_texto
 
 from Exportar_Excel import exportar_excel
 
